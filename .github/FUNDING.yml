@@ -1,0 +1,15 @@
+For each platform, replace the placeholder with your identifier:
+
+- **github**: list of up to 4 GitHub usernames (e.g., `[user1, user2]`)
+- **patreon**: single Patreon username
+- **open_collective**: single Open Collective slug
+- **ko_fi**: single Ko-fi username
+- **tidelift**: `platform-name/package-name` (e.g., `npm/babel`)
+- **community_bridge**: project name (e.g., `cloud-foundry`)
+- **liberapay**: single Liberapay username
+- **issuehunt**: single IssueHunt username
+- **lfx_crowdfunding**: project name (e.g., `cloud-foundry`)
+- **polar**: single Polar username
+- **buy_me_a_coffee**: single Buy Me a Coffee username
+- **thanks_dev**: single thanks.dev username
+- **custom**: list of up to 4 URLs (e.g., `['link1', 'link2']`)
